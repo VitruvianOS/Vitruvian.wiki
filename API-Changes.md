@@ -6,7 +6,11 @@ This page tracks the main changes of the native API compared to BeOS/Haiku.
 
 ### Processes
 
+* start_watching_system needs to be called with superuser privileges.
+
 ### Threads
+
+* Thread suspension is forbidden under V/OS. Any app trying to call suspend_thread will be killed.
 
 ### Filesystem
 

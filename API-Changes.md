@@ -10,4 +10,6 @@ This page tracks the main changes of the native API compared to BeOS/Haiku.
 
 ### Filesystem
 
+* File System layout changes (see dedicated page)
+
 ### libbe

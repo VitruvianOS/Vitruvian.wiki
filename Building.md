@@ -6,7 +6,7 @@
 * ninja
 
 ```
-sudo apt install autoconf automake bison build-essential cmake flex gcc-multilib git less libicns-dev libfreetype6-dev libinput-dev libncurses-dev libtool mtools ninja-build texinfo unzip zip zlib1g-dev
+sudo apt install autoconf automake bison build-essential cmake flex gcc-multilib git less  libopenexr-dev libicns-dev libfreetype6-dev libinput-dev libncurses-dev libtool mtools ninja-build texinfo unzip zip zlib1g-dev
 ```
 
 #### Getting the source code

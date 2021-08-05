@@ -11,7 +11,7 @@ sudo apt install autoconf automake bison build-essential cmake flex gcc-multilib
 
 #### Getting the source code
 
-git clone https://github.com/Barrett17/V-OS.git
+git clone https://github.com/VitruvianOS/Core.git
 
 #### Building V\OS
 

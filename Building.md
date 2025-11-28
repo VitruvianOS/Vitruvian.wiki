@@ -46,6 +46,7 @@ sudo apt install -y \
   ninja-build \
   xorriso \
   zlib1g-dev \
+  squashfs-tools \
   --fix-missing
 ```
 
